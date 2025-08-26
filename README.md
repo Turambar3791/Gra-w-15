@@ -1,3 +1,8 @@
+# Gra w 15
+Zdjęcie zawarte w projekcie należą do [Team Cherry](https://www.teamcherry.com.au/).  
+Wszelkie prawa do tego zdjęcia należą do właścicieli.  
+Zostało one użyte wyłącznie w celach edukacyjnych/prezentacyjnych.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
